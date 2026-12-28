@@ -21,3 +21,9 @@ chroma_db/
 # IDE
 .vscode/
 .idea/
+
+# PDF Documents
+data/raw/*.pdf
+
+# Vector Database
+storage/chroma_db/
