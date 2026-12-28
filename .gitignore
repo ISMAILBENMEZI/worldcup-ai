@@ -1,0 +1,23 @@
+# Environment
+.venv/
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Vector Database
+chroma_db/
+
+# Documents
+*.pdf
+
+# IDE
+.vscode/
+.idea/
